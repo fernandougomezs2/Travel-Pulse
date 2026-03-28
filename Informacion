@@ -1,0 +1,65 @@
+## Travel Pulse — Stack final
+
+### La idea en una línea
+Radar que cruza precios de vuelos + tendencias de búsqueda para decirle a la agencia **qué destino promocionar y cuándo.**
+
+---
+
+### Stack confirmado
+
+| Capa | Tecnología |
+|---|---|
+| Datos vuelos | Precios simulados |
+| Datos tendencia | `pytrends` |
+| Análisis | Pandas + NumPy |
+| Visualización | Plotly |
+| Frontend | Streamlit |
+| Scheduler | APScheduler |
+| Storage | SQLite |
+
+---
+
+### Las 2 pantallas
+
+**1. Radar de destinos**
+```
+Destino      Precio    Tendencia    Oportunidad
+Cancún        $3,200      Alta          🔥
+Madrid        $8,500      Media         ⚠️
+Miami         $4,100      Alta          🔥
+CDMX          $1,200      Baja          💤
+```
+
+**2. Calendario de promoción**
+```
+Enero   → Miami (precio mínimo del año)
+Febrero → Cancún (San Valentín + precio ok)
+Marzo   → Europa (tendencia sube)
+```
+
+---
+## Travel Pulse — Diseño completo
+
+### Stack técnicoAquí el diseño completo:
+
+---
+
+### Arquitectura---
+
+### Pantalla 1 — Radar de destinos---
+
+### Pantalla 2 — Calendario de promoción---
+
+### Stack resumido
+
+| Capa | Tecnología | Rol |
+|---|---|---|
+| Datos vuelos | Precios simulados | Sin API de vuelos |
+| Datos tendencia | pytrends | Google Trends gratis |
+| Análisis | Pandas + NumPy | Score de oportunidad |
+| Visualización | Plotly | Gráficas interactivas |
+| Frontend | Streamlit | Las 2 pantallas |
+| Scheduler | APScheduler | Refresco automático |
+| Storage | SQLite | Historial de consultas |
+
+¿Arrancamos con el código o primero defines los destinos que maneja la agencia?

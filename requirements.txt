@@ -1,0 +1,11 @@
+﻿streamlit
+pandas
+numpy
+plotly
+pytrends
+requests
+python-dotenv
+apscheduler
+pytest
+openpyxl
+tzdata
